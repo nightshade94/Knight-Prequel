@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Frieren_Prequel/Resources/Scenes/_TestScenes/Menu.unity
+    guid: a322086bf8cebf04a963eafa5d3d5a12
+  - enabled: 1
+    path: Assets/Frieren_Prequel/Resources/Scenes/_TestScenes/Start.unity
+    guid: e27a7ff2f2154204d9f46b40332c9454
+  - enabled: 1
+    path: Assets/Frieren_Prequel/Resources/Scenes/_TestScenes/Kingdom.unity
+    guid: bfd49f659031e544aa283c51a9a3926d
+  - enabled: 1
+    path: Assets/Frieren_Prequel/Resources/Scenes/_TestScenes/InKingdom.unity
+    guid: 0caf33dfc1fbc7e4199e767690dedcbd
+  - enabled: 1
+    path: Assets/Frieren_Prequel/Resources/Scenes/_TestScenes/State1.unity
+    guid: 9eb607aedb4d57a44bb38a56b5dc72c2
+  - enabled: 1
+    path: Assets/Frieren_Prequel/Resources/Scenes/_TestScenes/State2.unity
+    guid: c654afbb046795849a68583204a550f5
+  m_configObjects: {}
