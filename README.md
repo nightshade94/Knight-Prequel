@@ -60,6 +60,7 @@ Frieren-Prequel/
 ├── .gitattributes          # Line ending and Git behaviour settings
 ├── .gitignore              # Files/folders ignored by Git
 ├── Frieren-Prequel.sln     # Visual Studio solution file (for Visual Studio's users)
+├── Release                 # Built game, playable for Windows Player
 └── README.md               # Project documentation
 </pre>
 
